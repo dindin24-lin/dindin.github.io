@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Linlin 💜</title>
+
+<style>
+  body {
+    background: linear-gradient(135deg, #2b0a3d, #5c2a82);
+    font-family: 'Comic Sans MS', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    color: white;
+  }
+
+  .card {
+    background: #3a145e;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    max-width: 90%;
+  }
+
+  h1 {
+    color: #ffb6ff;
+  }
+
+  p {
+    font-size: 18px;
+    margin: 15px 0;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 10px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+
+  .yes {
+    background: #ff4fd8;
+    color: white;
+  }
+
+  .no {
+    background: #111;
+    color: #ffb6ff;
+    position: relative;
+  }
+
+  .kuromi {
+    font-size: 45px;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="kuromi">💀🎀</div>
+  <h1>Linlin 💕</h1>
+  <p id="text">
+    Yoo babe, I know you're still mad, and I'm sorry. soooo valentine's is coming :><br><br>
+    Will you be my Valentine?
+  </p>
+
+  <button class="yes" onclick="yesClicked()">Yes....</button>
+  <button class="no" onclick="noClicked()">No</button>
+</div>
+
+<audio autoplay loop>
+  <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Kevin_MacLeod/Valentines_Day/Kevin_MacLeod_-_Carefree.mp3">
+</audio>
+
+<script>
+  let noCount = 0;
+  const text = document.getElementById("text");
+  const yesBtn = document.querySelector(".yes");
+  const noBtn = document.querySelector(".no");
+
+  function noClicked() {
+    noCount++;
+
+    if (noCount === 1) {
+      text.innerHTML = "Please baby😭, don't be like this, macrycry ako Neto bb..";
+      yesBtn.innerText = "Oo....";
+      noBtn.innerText = "ayaw ko";
+    }
+
+    else if (noCount === 2) {
+      text.innerHTML = "Babyyy, my Queen, are you still mad ba? So sorry talaga pleaseee forgive dindin na, love na love ka nya, gusto gusto ka nya samahan this coming valentine🥺";
+      yesBtn.innerText = "Oo na..";
+      noBtn.innerText = "Ayoko ngaa";
+    }
+
+    else if (noCount === 3) {
+      text.innerHTML = "Babyyyy, my pookie wookiee dookiee cutiee patootiee, please be my valentine🥺";
+      yesBtn.innerText = "Sige na nga..";
+      noBtn.innerText = "bahala ka jan...";
+    }
+
+    else if (noCount >= 4) {
+      text.innerHTML = "Ammok no dimo kayat, talaga a dimo kayat, ngem ita diak awaten ti saan, nangruna iti birthday ti puso . hehe :>";
+      yesBtn.innerText = "Yes daddy!!😍";
+      noBtn.innerText = "No🤪";
+
+      noBtn.addEventListener("mouseover", runaway);
+    }
+  }
+
+  function runaway() {
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * (window.innerWidth - 100) + "px";
+    noBtn.style.top = Math.random() * (window.innerHeight - 50) + "px";
+  }
+
+  function yesClicked() {
+    document.body.innerHTML = `
+      <div style="text-align:center; color:white;">
+        <h1 style="color:#ffb6ff;">Yay 💜</h1>
+        <p style="font-size:22px;">
+          Yay, dindin is so happy to be your valentine❤️💙<br>
+          I'm excited pajud😎 kasi may paparating...<br><br>
+          I love you bbsharkk❤️
+        </p>
+      </div>
+    `;
+  }
+</script>
+
+</body>
+</html>
